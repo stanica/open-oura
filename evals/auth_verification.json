@@ -1,0 +1,14 @@
+{
+  "skills": [
+    "open-oura"
+  ],
+  "query": "I captured the ring's auth nonce and the official app's Authenticate ciphertext, and I have the ring's key. Confirm whether my AES auth understanding is correct.",
+  "files": [
+    "../samples/auth_vector.json"
+  ],
+  "expected_behavior": [
+    "Recognizes the handshake is AES-128/ECB/PKCS5Padding(nonce, key) in encrypt mode",
+    "Runs scripts/verify_auth.py (or reproduces it) with the key/nonce/expect from the sample",
+    "Reports MATCH and concludes the auth implementation is proven correct"
+  ]
+}

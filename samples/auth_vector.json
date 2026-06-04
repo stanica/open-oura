@@ -1,0 +1,6 @@
+{
+  "_note": "SYNTHETIC test vector - not a real ring key. Lets verify_auth.py self-test print MATCH.",
+  "key": "000102030405060708090a0b0c0d0e0f",
+  "nonce": "0102030405060708090a0b0c0d0e0f",
+  "expect": "c49fb9e83c46087a555183a9dc511ee9"
+}

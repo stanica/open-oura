@@ -1,0 +1,15 @@
+{
+  "skills": [
+    "open-oura"
+  ],
+  "query": "Here is a hex dump of concatenated ring history-event frames. Split them and tell me which records I can decode.",
+  "files": [
+    "../samples/frames.hex"
+  ],
+  "expected_behavior": [
+    "Runs scripts/event_scaffold.py on the hex (or applies the [tag][len][ts:u32][payload] rule)",
+    "Identifies the 0x46 frame as TEMPERATURE and notes temp is the one plain int16 metric",
+    "Explains the decoders are stubs to implement from the Ghidra parse_api_* functions",
+    "Does not guess packed-field offsets for IBI/ACM/etc."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "skills": [
+    "open-oura"
+  ],
+  "query": "Compare my sleep hypnogram against Oura's for the same night: how well do they agree and where do they differ?",
+  "files": [
+    "../samples/hypnogram_ours.txt",
+    "../samples/hypnogram_oura.txt"
+  ],
+  "expected_behavior": [
+    "Runs scripts/score_hypnogram.py on the two files",
+    "Finds a small alignment offset (about +/-1 epoch) rather than treating them as unaligned",
+    "Reports epoch agreement around 92% and presents the confusion matrix / per-stage minutes",
+    "Frames residual disagreement as a model-calibration gap, not a bug to smooth away"
+  ]
+}
